@@ -1,0 +1,34 @@
+
+# User Create Request
+
+*This model accepts additional fields of type Object.*
+
+## Structure
+
+`UserCreateRequest`
+
+## Fields
+
+| Name | Type | Tags | Description | Getter | Setter |
+|  --- | --- | --- | --- | --- | --- |
+| `Email` | `String` | Optional | The email address associated with the account. | String getEmail() | setEmail(String email) |
+| `Id` | `String` | Optional | The unique partner-defined identifier for the user. | String getId() | setId(String id) |
+| `IsDisabled` | `Boolean` | Optional | Indicates whether the user has been disabled. Defaults to `false`. | Boolean getIsDisabled() | setIsDisabled(Boolean isDisabled) |
+| `Metadata` | `String` | Optional | Additional information you can store about the `user`. | String getMetadata() | setMetadata(String metadata) |
+| `AdditionalProperties` | `Map<String, Object>` | Optional | - | Object getAdditionalProperty(String key) | additionalProperty(String key, Object value) |
+
+## Example (as JSON)
+
+```json
+{
+  "email": "example@example.com",
+  "id": "My-Unique-ID",
+  "is_disabled": false,
+  "metadata": "{\\\"type\\\": \\\"individual\\\", \\\"status\\\": \\\"preferred\\\"}",
+  "exampleAdditionalProperty": {
+    "key1": "val1",
+    "key2": "val2"
+  }
+}
+```
+
